@@ -1,0 +1,9 @@
+C:\ecommerce_project\ecommerce-microservices\customer-service\src\main\java\com\example\ecommerce\dto\CustomerDTO.java
+C:\ecommerce_project\ecommerce-microservices\customer-service\src\main\java\com\example\ecommerce\entity\Customer.java
+C:\ecommerce_project\ecommerce-microservices\customer-service\src\main\java\com\example\ecommerce\exception\GlobalExceptionHandler.java
+C:\ecommerce_project\ecommerce-microservices\customer-service\src\main\java\com\example\ecommerce\exception\ResourceNotFoundException.java
+C:\ecommerce_project\ecommerce-microservices\customer-service\src\main\java\com\example\ecommerce\mapper\CustomerMapper.java
+C:\ecommerce_project\ecommerce-microservices\customer-service\src\main\java\com\example\ecommerce\CustomerServiceApplication.java
+C:\ecommerce_project\ecommerce-microservices\customer-service\src\main\java\com\example\ecommerce\repository\CustomerRepository.java
+C:\ecommerce_project\ecommerce-microservices\customer-service\src\main\java\com\example\ecommerce\controller\CustomerController.java
+C:\ecommerce_project\ecommerce-microservices\customer-service\src\main\java\com\example\ecommerce\service\CustomerService.java

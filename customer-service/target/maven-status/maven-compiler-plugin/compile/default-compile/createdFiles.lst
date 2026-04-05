@@ -1,0 +1,10 @@
+com\example\ecommerce\dto\CustomerDTO.class
+com\example\ecommerce\entity\Customer.class
+com\example\ecommerce\CustomerServiceApplication.class
+com\example\ecommerce\entity\Customer$CustomerBuilder.class
+com\example\ecommerce\exception\GlobalExceptionHandler.class
+com\example\ecommerce\service\CustomerService.class
+com\example\ecommerce\mapper\CustomerMapper.class
+com\example\ecommerce\repository\CustomerRepository.class
+com\example\ecommerce\controller\CustomerController.class
+com\example\ecommerce\exception\ResourceNotFoundException.class
